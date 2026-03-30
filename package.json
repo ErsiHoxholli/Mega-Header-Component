@@ -1,7 +1,9 @@
 {
-  "name": "my-heroui-app",
-  "version": "0.1.0",
-  "private": true,
+  "name": "mega-header-demo",
+  "version": "1.0.0",
+  "private": false,
+  "license": "MIT",
+  "description": "A glassmorphic mega-menu navigation component built with Next.js, HeroUI, Framer Motion, and Tailwind CSS 4.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,6 +11,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@heroui/button": "^2.2.32",
+    "@heroui/link": "^2.2.26",
+    "@heroui/navbar": "^2.2.30",
+    "@heroui/react": "^3.0.1",
+    "framer-motion": "^12.38.0",
     "next": "16.2.1",
     "react": "19.2.4",
     "react-dom": "19.2.4"

@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MegaHeader — Glassmorphic Navigation Component
+
+A production-ready, glassmorphic mega-menu navigation component built with **Next.js 16**, **HeroUI v3**, **Framer Motion**, and **Tailwind CSS 4**.
+
+## Features
+
+- **Glassmorphic surface** — unified blur layer for header + mega-menu, no seams
+- **3-level hierarchy** — categories, subcategories, and sub-items from a single data structure
+- **CSS grid animation** — flicker-free mega-menu expansion via `grid-template-rows`
+- **Fully responsive** — desktop mega-menu with hover intent, mobile accordion with recursive nesting
+- **Keyboard accessible** — Escape to close, tab to navigate
+- **Animated brand** — letter-by-letter gradient sweep on mount with staggered pill entrances
+- **CMS-ready** — all navigation data passed via props, zero hardcoded content
+- **Zero external CSS** — everything is Tailwind utility classes
+
+## Tech Stack
+
+| Technology | Version |
+|---|---|
+| Next.js | 16 |
+| React | 19 |
+| HeroUI | 3 |
+| Framer Motion | 12 |
+| Tailwind CSS | 4 |
+| TypeScript | 5 |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# Install dependencies
+pnpm install
+
+# Start the development server
 pnpm dev
-# or
-bun dev
+
+# Build for production
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the demo.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+.
+├── app/
+│   ├── layout.tsx          # Root layout with providers and header
+│   ├── page.tsx            # Demo page showcasing the component
+│   ├── providers.tsx       # HeroUI RouterProvider setup
+│   ├── site-header.tsx     # Header wrapper with sample data
+│   └── globals.css         # Tailwind CSS 4 entry point
+├── mega-header-component/
+│   ├── index.ts            # Barrel exports
+│   ├── mega-header.tsx     # The component (client component)
+│   ├── types.ts            # TypeScript interfaces
+│   ├── sample-data.ts      # Demo navigation data
+│   └── README.md           # Component documentation
+└── package.json
+```
 
-## Learn More
+## Component Usage
 
-To learn more about Next.js, take a look at the following resources:
+```tsx
+import { MegaHeader } from "@/mega-header-component";
+import { sampleItems, sampleBrand, sampleNavSettings } from "@/mega-header-component";
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+<MegaHeader
+  items={sampleItems}
+  brand={sampleBrand}
+  navSettings={sampleNavSettings}
+/>
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See [`mega-header-component/README.md`](./mega-header-component/README.md) for full documentation, data structures, and customization options.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
