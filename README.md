@@ -2,6 +2,16 @@
 
 A production-ready, glassmorphic mega-menu navigation component built with **Next.js 16**, **HeroUI v3**, **Framer Motion**, and **Tailwind CSS 4**.
 
+## Preview
+
+### Default Header
+
+![MegaHeader default collapsed state](screenshots/Mega-Header-Collapsed.png)
+
+### Mega-Menu Expanded
+
+![MegaHeader with mega-menu open](screenshots/Mega-Header-Shown.png)
+
 ## Features
 
 - **Glassmorphic surface** — unified blur layer for header + mega-menu, no seams
